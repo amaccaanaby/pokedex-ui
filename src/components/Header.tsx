@@ -16,7 +16,7 @@ interface HeaderProps {
                     <div className="border border-black bg-amber-100 font-bold text-sm">
                     PAGE {currentPage + 1}
                     </div>
-                    <div className="absolute inset-0 translate-x-2 translate-y-2 border bg-yellow-300 z-[-10]"></div>
+                    <div className="absolute inset-0 translate-x-2 translate-y-2 border bg-yellow-300 -z-10"></div>
                 </div>
             </div>
 

@@ -27,7 +27,7 @@ function PokemonCard({ pokemonList }: PokemonCardProps){
                         console.log(pokemon.sprites.front_default)
                         return(
                             <div className="relative group border w-full aspect-square bg-white flex flex-col gap-4">
-                                <div className="absolute inset-0 translate-x-2 translate-y-2 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform border bg-yellow-300 z-[-10]"></div>
+                                <div className="absolute inset-0 translate-x-2 translate-y-2 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform border bg-yellow-300 -z-10"></div>
 
                                 {/* header atasnya */}
                                 <div className="flex justify-between border-b h-8 items-center px-2 bg-yellow-50">

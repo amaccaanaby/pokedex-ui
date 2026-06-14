@@ -3,7 +3,7 @@ import './App.css'
 import PokemonList from './components/PokemonList';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [] = useState(0)
 
   return (
     <>
