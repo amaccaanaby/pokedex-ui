@@ -3,7 +3,6 @@ import ReactDOM from 'react-dom/client';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'; // Import ini
 import App from './App';
 import './index.css'
-import Header from './components/Header';
 
 const queryClient = new QueryClient();
 
